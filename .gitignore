@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Alembic
+alembic/versions/*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test/diagnostic scripts (optional - remove if you want to keep them)
+diagnose*.py
+debug_*.py
+fix_*.py
+add_*.py
+check_*.py
+list_*.py
+run_api_tests*.py
+schema_dump.py
+generate_tracker.py
+remove_auth.py
+endpoint_diagnosis.csv
